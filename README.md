@@ -1,3 +1,7 @@
+Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/two-thirds-pair-bound; archived copy with full history. Licence unchanged.
+
+Zenodo: <https://doi.org/10.5281/zenodo.24372238>
+
 # Replay supplement for A two-thirds-power adiabatic bound for electronic pair order
 
 When do slow quantum phonons force local electron-pair correlations to decay exponentially? For square-lattice Holstein and bond Su-Schrieffer-Heeger (SSH) models, the paper gives an explicit high-temperature region where fixed finite-support electronic fields of opposite nonzero even charge cluster exponentially. In the adiabatic limit $\Omega\downarrow0$ at fixed positive hopping $t$ and phonon relaxation energy $U$, the upper bound on the electronic pairing diagnostic, in energy units, has order $\Omega^{2/3}[\log(E/\Omega)]^{1/3}$, where $\Omega$ is the phonon energy and $E=t$ (Holstein) or $E=t+U$ (bond SSH). The result uses full quantum phonon paths and requires no regular bare Fermi surface. It is not a predicted or measured transition temperature; the linear-in-$\Omega$ ceiling remains open, and the paper supplies no physical lower bound.
