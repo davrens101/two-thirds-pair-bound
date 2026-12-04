@@ -1,4 +1,6 @@
-Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/two-thirds-pair-bound; archived copy with full history. Licence unchanged.
+Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24372238>
 
@@ -22,11 +24,11 @@ Here $\tau=k_BT$ is temperature in energy units and $\beta=1/\tau$. The table gi
 | Finite replay identities and mutation guards. | Exact finite algebraic identities and interval bounds only; the replay does not formalize analytic or thermodynamic arguments. | certified | `replay/RESULT.md` and `replay/linear5/SHARPNESS.md` |
 | Linear-in-phonon-energy pairing ceiling remains open. | Fixed positive hopping and relaxation energy in the adiabatic limit; the theorem gives an $\Omega^{2/3}[\log(E/\Omega)]^{1/3}$ upper bound and no physical lower bound. | open | Overview and Appendix E |
 
-Research record: [A two-thirds-power adiabatic bound for electronic pair order](https://supermatics.io/research/two-thirds-pair-bound).
+Research record: [A two-thirds-power adiabatic bound for electronic pair order](https://doi.org/10.5281/zenodo.24372238).
 
-Davis Rens, SuperMatics Inc. ([ORCID](https://orcid.org/0000-0001-5839-5197)).
+Davis Rens, SuperMatics (acquired 2026) ([ORCID](https://orcid.org/0000-0001-5839-5197)).
 
-This repository accompanies the preprint [A two-thirds-power adiabatic bound for electronic pair order](https://doi.org/10.5281/zenodo.24372238). The replay supplement is [10.5281/zenodo.24372242](https://doi.org/10.5281/zenodo.24372242). The source repository is [two-thirds-pair-bound](https://github.com/SuperMatics-Inc/two-thirds-pair-bound). Related prior notes are [Suppression of electronic pair order for slow lattice phonons](https://doi.org/10.5281/zenodo.24366508) and [Pair density matrices and axial helicity for quantum bond phonons on cylinders](https://doi.org/10.5281/zenodo.24369897).
+This repository accompanies the preprint [A two-thirds-power adiabatic bound for electronic pair order](https://doi.org/10.5281/zenodo.24372238). The replay supplement is [10.5281/zenodo.24372242](https://doi.org/10.5281/zenodo.24372242). The source repository is [two-thirds-pair-bound](https://github.com/davrens101/two-thirds-pair-bound). Related prior notes are [Suppression of electronic pair order for slow lattice phonons](https://doi.org/10.5281/zenodo.24366508) and [Pair density matrices and axial helicity for quantum bond phonons on cylinders](https://doi.org/10.5281/zenodo.24369897).
 
 ## Scope and evidence
 
@@ -56,7 +58,7 @@ With Python 3.12+, install `mpmath` and run both mutant-checking drivers from th
 python -m pip install mpmath==1.4.1
 (cd replay && python -B replay.py --all-mutants)
 (cd replay/linear5 && python -B replay.py --all-mutants)
-sha256sum -c MANIFEST.sha256
+grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff|\.github/workflows/ci\.yml)$' MANIFEST.sha256 | sha256sum -c -
 ```
 
 The manuscript can be built from `paper/` with Tectonic:

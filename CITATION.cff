@@ -5,10 +5,10 @@ authors:
   - family-names: Rens
     given-names: Davis
     email: davisrens@gmail.com
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: 'https://orcid.org/0000-0001-5839-5197'
 doi: 10.5281/zenodo.24372242
-url: https://supermatics.io/research/two-thirds-pair-bound
+url: https://doi.org/10.5281/zenodo.24372238
 version: 1.0.0
 license: Apache-2.0
 references:
@@ -19,7 +19,7 @@ references:
       - family-names: Rens
         given-names: Davis
         email: davisrens@gmail.com
-        affiliation: SuperMatics Inc.
+        affiliation: SuperMatics (acquired 2026)
         orcid: 'https://orcid.org/0000-0001-5839-5197'
     year: 2026
     doi: 10.5281/zenodo.24372238
@@ -30,7 +30,7 @@ references:
     authors:
       - family-names: Rens
         given-names: Davis
-        affiliation: SuperMatics Inc.
+        affiliation: SuperMatics (acquired 2026)
         orcid: 'https://orcid.org/0000-0001-5839-5197'
     year: 2026
     doi: 10.5281/zenodo.24366508
@@ -40,7 +40,7 @@ references:
     authors:
       - family-names: Rens
         given-names: Davis
-        affiliation: SuperMatics Inc.
+        affiliation: SuperMatics (acquired 2026)
         orcid: 'https://orcid.org/0000-0001-5839-5197'
     year: 2026
     doi: 10.5281/zenodo.24369897
