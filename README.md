@@ -1,10 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24372238>
-
 # Replay supplement for A two-thirds-power adiabatic bound for electronic pair order
+
+Verify finite checks supporting an explicit region of pair-correlation decay in the slow-phonon Holstein and bond-SSH models.
+
+**Preprint, sole author: Davis Rens.**
+
+Quick check (see dependencies below): `(cd replay && python -B replay.py --all-mutants)`.
+
 
 When do slow quantum phonons force local electron-pair correlations to decay exponentially? For square-lattice Holstein and bond Su-Schrieffer-Heeger (SSH) models, the paper gives an explicit high-temperature region where fixed finite-support electronic fields of opposite nonzero even charge cluster exponentially. In the adiabatic limit $\Omega\downarrow0$ at fixed positive hopping $t$ and phonon relaxation energy $U$, the upper bound on the electronic pairing diagnostic, in energy units, has order $\Omega^{2/3}[\log(E/\Omega)]^{1/3}$, where $\Omega$ is the phonon energy and $E=t$ (Holstein) or $E=t+U$ (bond SSH). The result uses full quantum phonon paths and requires no regular bare Fermi surface. It is not a predicted or measured transition temperature; the linear-in-$\Omega$ ceiling remains open, and the paper supplies no physical lower bound.
 
@@ -76,3 +77,7 @@ The GitHub Actions workflow verifies the manifest, runs both replay scripts with
 The replay code and documentation in this repository are licensed under Apache-2.0; the preprint is distributed under CC-BY-4.0 through its Zenodo record.
 
 AI agents generated proofs, certificates, code, and manuscript drafts and edits under D. Rens' direction and review.
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
