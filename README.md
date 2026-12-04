@@ -1,6 +1,6 @@
 Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
 
-README.md and CITATION.cff were edited after release and are excluded from this check.
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24372238>
 
@@ -58,7 +58,7 @@ With Python 3.12+, install `mpmath` and run both mutant-checking drivers from th
 python -m pip install mpmath==1.4.1
 (cd replay && python -B replay.py --all-mutants)
 (cd replay/linear5 && python -B replay.py --all-mutants)
-grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff)$' MANIFEST.sha256 | sha256sum -c -
+grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff|\.github/workflows/ci\.yml)$' MANIFEST.sha256 | sha256sum -c -
 ```
 
 The manuscript can be built from `paper/` with Tectonic:
